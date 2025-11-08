@@ -1,0 +1,25 @@
+.form-control:hover {
+  border-color: #516bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.fullCard {
+  padding: 10px;
+}
+
+.fullCard:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+  transition: transform 0.2s;
+}
+
+.utility-btn {
+  margin-left: 5px;
+}
+
+.cart-btn {
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1050;
+  border-radius: 50px;
+}
